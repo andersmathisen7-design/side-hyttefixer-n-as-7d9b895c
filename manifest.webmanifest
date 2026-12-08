@@ -1,0 +1,25 @@
+{
+  "name": "Hyttefixer'n AS",
+  "short_name": "Hyttefixer'n",
+  "description": "Hyttefixer'n AS i Lismarka bygger nytt og på, tar totalentreprise og ser etter hytta di med tilsyn, snømåking og service.",
+  "lang": "nb",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1f3a2e",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
